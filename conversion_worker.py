@@ -296,6 +296,8 @@ class ConversionWorker(QThread):
                 # Switch based on type
                 if self.input_type == "Pcan .trc":
                     self.convert_pcan_trc()
+                elif self.input_type == "CSS .csv":
+                    self.convert_css_csv()
                 elif self.input_type == "CSS CLx000 .txt":
                     self.convert_css_txt()
                 elif self.input_type == "MF4 Log .mf4":
