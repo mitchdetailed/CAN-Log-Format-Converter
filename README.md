@@ -18,9 +18,9 @@ Any of the formats below can be used as either input or output:
 | Format | Extension | Description |
 |---|---|---|
 | **PCAN .trc** | `.trc` | PEAK PCAN-View trace files (v2.1) |
-| **CSS .csv** | `.csv` | CSS Electronics CSV log format |
+| **CSS .csv** | `.csv` | CSS Electronics CSV log format ([CANedge](https://www.csselectronics.com/products/can-bus-data-logger-4g-lte-canedge3-gnss) mdf2csv, [CANsub](https://www.csselectronics.com/products/can-fd-usb-interface-ethernet-cansub-2)) |
 | **CSS CLx000 .txt** | `.txt` | CSS Electronics CLx000 TXT log format |
-| **MF4 Log .mf4** | `.mf4` | ASAM MDF4 measurement data format |
+| **MF4 Log .mf4** | `.mf4` | ASAM MDF4 measurement data format (e.g. [CANedge](https://www.csselectronics.com/products/can-bus-data-logger-4g-lte-canedge3-gnss)) |
 | **Busmaster .log** | `.log` | Busmaster CAN logger format |
 | **Motec CAN Inspector .asc** | `.asc` | MoTeC CAN Inspector ASCII log |
 | **Kvaser .asc** | `.asc` | Kvaser ASCII log format |
